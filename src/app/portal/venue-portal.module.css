@@ -1,6 +1,12 @@
-:global(html):has(.portal),
+:global(html):has(.portal) {
+  /* Safari extends the document canvas beneath its translucent controls. */
+  background: #000 url("/portal/poster.jpg") center / cover no-repeat fixed;
+  color-scheme: dark;
+  overscroll-behavior: none;
+}
+
 :global(body):has(.portal) {
-  background: #000;
+  background: transparent;
   color-scheme: dark;
   overscroll-behavior: none;
 }
@@ -14,7 +20,7 @@
   isolation: isolate;
   min-height: 100svh;
   min-height: 100dvh;
-  background: #000;
+  background: transparent;
   color: var(--text-primary);
   font-size: 16px;
   line-height: 20px;
@@ -37,7 +43,7 @@
 }
 
 .media, .poster, .video, .overlay {
-  position: fixed;
+  position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -71,22 +77,41 @@
   box-shadow: 0 8px 48px rgb(0 0 0 / 45%);
 }
 
-.glass::before,
-.glass::after {
-  content: "";
+.glassBlur,
+.glassLuminosity,
+.glassFloor,
+.videoGlass {
   position: absolute;
   inset: 0;
   z-index: -1;
   border-radius: inherit;
   pointer-events: none;
 }
-.glass::before {
-  background: rgb(26 26 26 / 97%);
-  mix-blend-mode: luminosity;
+
+/* Keep blur and blend modes on separate layers: iOS composites video separately. */
+.glassBlur {
   -webkit-backdrop-filter: blur(30px);
   backdrop-filter: blur(30px);
 }
-.glass::after { background: #1a1a1a; mix-blend-mode: lighten; }
+.glassLuminosity { background: rgb(26 26 26 / 97%); mix-blend-mode: luminosity; }
+.glassFloor { background: #1a1a1a; mix-blend-mode: lighten; }
+
+/* One video decoder supplies both the sharp hero and this synchronized surface. */
+.videoGlass { overflow: hidden; background: #1a1a1a; }
+.videoGlass::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / 20%); }
+.glassFrame {
+  position: absolute;
+  left: var(--backdrop-x, 0px);
+  top: var(--backdrop-y, calc(413px - 100dvh));
+  width: var(--backdrop-width, 100vw);
+  height: var(--backdrop-height, 100dvh);
+  max-width: none;
+  object-fit: cover;
+  filter: blur(30px);
+}
+.glassCanvas { opacity: 0; }
+.glassCanvas[data-ready="true"] { opacity: 1; }
+.glassCanvas[data-ready="true"] + img { visibility: hidden; }
 
 .logo {
   width: 52px;
