@@ -79,7 +79,8 @@
 
 .glassBlur,
 .glassLuminosity,
-.glassFloor {
+.glassFloor,
+.videoGlass {
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -94,6 +95,23 @@
 }
 .glassLuminosity { background: rgb(26 26 26 / 97%); mix-blend-mode: luminosity; }
 .glassFloor { background: #1a1a1a; mix-blend-mode: lighten; }
+
+/* One video decoder supplies both the sharp hero and this synchronized surface. */
+.videoGlass { overflow: hidden; background: #1a1a1a; }
+.videoGlass::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / 20%); }
+.glassFrame {
+  position: absolute;
+  left: var(--backdrop-x, 0px);
+  top: var(--backdrop-y, calc(413px - 100dvh));
+  width: var(--backdrop-width, 100vw);
+  height: var(--backdrop-height, 100dvh);
+  max-width: none;
+  object-fit: cover;
+  filter: blur(30px);
+}
+.glassCanvas { opacity: 0; }
+.glassCanvas[data-ready="true"] { opacity: 1; }
+.glassCanvas[data-ready="true"] + img { visibility: hidden; }
 
 .logo {
   width: 52px;
