@@ -14,6 +14,16 @@ function Icon({ name }: { name: string }) {
   return <img src={`/portal/icons/${name}.svg`} alt="" aria-hidden="true" />;
 }
 
+function GlassMaterial() {
+  return (
+    <>
+      <span className={styles.glassBlur} aria-hidden="true" />
+      <span className={styles.glassLuminosity} aria-hidden="true" />
+      <span className={styles.glassFloor} aria-hidden="true" />
+    </>
+  );
+}
+
 export default function VenuePortal({ fontClassName }: { fontClassName: string }) {
   const [guests, setGuests] = useState(2);
   const [draftGuests, setDraftGuests] = useState(2);
@@ -75,11 +85,13 @@ export default function VenuePortal({ fontClassName }: { fontClassName: string }
       <div className={styles.shell}>
         <header className={styles.toolbar}>
           <div className={`${styles.logo} ${styles.glass}`}>
+            <GlassMaterial />
             <img src="/portal/logo.jpg" alt="Ранак" width="44" height="44" />
           </div>
         </header>
 
         <section className={`${styles.card} ${styles.glass}`} aria-labelledby="venue-title">
+          <GlassMaterial />
           <header className={styles.venue}>
             <div className={styles.nameAndRating}>
               <h1 id="venue-title">Ранак</h1>
