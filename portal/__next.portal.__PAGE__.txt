@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[83137,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0k_stxuvasp0b.js"],"default"]
+3:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+10:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0axdrs6tow-4n.js"],""]
+:HL["/_next/static/chunks/0imc5-_byh5sb.css","style"]
+:HL["/_next/static/chunks/0cyoh3posco-2.css","style"]
+:HL["/_next/static/chunks/1w9de4778k0c2.css","style"]
+7:X
+f:X
+f:C
+0:{"buildId":"7TGMyvRpiPJ0D9GYFc954","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"fontClassName":"inter_131ccbb1-module__2UWH4W__className"}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0imc5-_byh5sb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0k_stxuvasp0b.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ранак — бронирование столика"}],["$","meta","1",{"name":"description","content":"Ранак, пл. Свободы 4, Минск. Выберите количество гостей для вашего визита."}],["$","link","2",{"rel":"canonical","href":"https://nixroll.co/portal/"}],["$","meta","3",{"property":"og:title","content":"Ранак — бронирование столика"}],["$","meta","4",{"property":"og:description","content":"пл. Свободы 4, Минск"}],["$","meta","5",{"property":"og:url","content":"https://nixroll.co/portal/"}],["$","meta","6",{"property":"og:locale","content":"ru_BY"}],["$","meta","7",{"property":"og:image","content":"https://nixroll.co/portal/poster.jpg"}],["$","meta","8",{"property":"og:image:width","content":"720"}],["$","meta","9",{"property":"og:image:height","content":"960"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Ранак — бронирование столика"}],["$","meta","13",{"name":"twitter:description","content":"пл. Свободы 4, Минск"}],["$","meta","14",{"name":"twitter:image","content":"https://nixroll.co/portal/logo.jpg"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.3dllw0_wozupo.svg","sizes":"any","type":"image/svg+xml"}],["$","$La","16",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0cyoh3posco-2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true}]],["$","html",null,{"lang":"en","className":"inter_2c8e4a9b-module__4tViSW__variable","children":["$","body",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"not-found-module__HS70Aa__page","children":["$","div",null,{"className":"not-found-module__HS70Aa__row","children":[["$","p",null,{"className":"not-found-module__HS70Aa__code","children":"404"}],["$","p",null,{"className":"not-found-module__HS70Aa__message","children":["This page could not be found. ",["$","$L10",null,{"href":"/","className":"not-found-module__HS70Aa__link","children":"Back to nixroll.co"}]]}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1w9de4778k0c2.css","precedence":"next"}]]]}]}]}]]}],"isPartial":"$@11","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+5:null
+7:300
+13:true
+7:C
+12:0
+b:"$undefined"
+e:"$undefined"
+11:"$undefined"
+6:"$undefined"
